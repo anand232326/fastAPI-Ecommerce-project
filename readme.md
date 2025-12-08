@@ -41,6 +41,35 @@ EcomFarm/
 ```
 
 ---
+## Enviroment Variables 
+- **Frontend**
+```env
+ VITE_APP_RAZORPAY_KEY_ID=
+VITE_APP_BACKEND_URI=
+
+```
+
+- **Backend**
+```env
+MONGO_URI=
+MONGO_DB=ecommerce_farm
+
+
+JWT_AUTH_SCREATE="!@#$%^&*(@#$%^&*())"
+
+API_KEY_CLOUDINARY=
+API_SCREATE_CLOUDINARY=
+CLOUD_NAME_CLOUDINARY=
+
+
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SCREATE=
+
+FRONTEND_URI=
+```
+
+
+---
 
 ## 📦 Installation & Setup
 
