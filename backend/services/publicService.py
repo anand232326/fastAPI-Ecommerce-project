@@ -2,6 +2,7 @@ from models import productModel
 from config.db import product_collection
 from random import choice
 from fastapi import status, HTTPException
+
 async def getAllProductsService():
     products = []
 
@@ -18,6 +19,7 @@ async def getAllProductsService():
         products.append(product)
 
     return products
+
 
 async def getProductBySlugService(slug):
 

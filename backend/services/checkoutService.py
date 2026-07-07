@@ -6,6 +6,7 @@ from config.razorpayConfig import RazorPayClient
 from fastapi.responses import RedirectResponse
 from random import randint
 from datetime import datetime
+
 async def makeCheckout(data:checkoutModel.MakeCheckout,userId:str):
     # user information
     data= data.dict()

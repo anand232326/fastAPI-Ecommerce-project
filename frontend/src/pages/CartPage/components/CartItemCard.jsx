@@ -5,6 +5,7 @@ import { FaMinus, FaPlus } from 'react-icons/fa'
 import { toast } from 'react-toastify'
 
 const CartItemCard = ({data,fetchAllProducts}) => {
+  
         const [loading,setLoading] = useState(false)
   
         const cartOperation=async(operation='')=>{

@@ -1,7 +1,7 @@
 import LoaderComponent from '@/components/ui/LoaderComponent'
 import { useAuthContext } from '@/context/AuthContext'
 import { axiosClient } from '@/utils/axiosClient'
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import AddAdressModel from '../auth/ProfileUser/components/AddAddressModel'
 import * as yup from 'yup'
@@ -9,6 +9,7 @@ import { ErrorMessage, Field, Form, Formik } from 'formik'
 import clsx from 'clsx'
 import { Link } from 'react-router-dom'
 import { ENVConstants } from '@/constant/env.constants'
+
 const CheckoutPage = () => {
 
 

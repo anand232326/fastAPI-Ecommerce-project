@@ -1,5 +1,6 @@
 from fastapi import status, HTTPException
 from services import publicService
+
 async def getAllProductsController():
     try:
         return await publicService.getAllProductsService()
